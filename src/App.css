@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  font-family: "Red Hat Text", Arial, sans-serif;
+  background-color: #fcf8f5;
+  min-height: 100vh;
+}
+
+.main-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Changed from 1fr 400px to prevent blank space */
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.products-section h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #87635a;
+  margin-bottom: 2rem;
+}
+
+.cart-section {
+  position: sticky;
+  top: 2rem;
+  height: fit-content;
+  min-width: 350px; /* Ensure minimum width for cart */
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .products-section h1 {
+    font-size: 2rem;
+  }
+
+  .cart-section {
+    position: static;
+    min-width: auto;
+  }
+}
